@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Listagens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="listagens.html">Portfólio</a>
+        <ul>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="cadastros.html">Cadastros</a></li>
+            <li><a href="listagens.html">Listagens</a></li>
+        </ul>
+    </nav>
+
+    <section class="secao secao-destaque">
+        <div class="card">
+            <h3>Acesso Restrito ao Projeto</h3>
+            <p>Insira os dados do projeto para liberar acesso interno.</p>
+            <form action="/Sistema/LoginProjeto" method="POST" class="form-linha">
+                <input type="text" name="nomeProjeto" placeholder="Nome do Projeto" required>
+                <input type="password" name="chaveAcesso" placeholder="Chave de Acesso" required>
+                <button type="submit" class="btn">Entrar</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="secao">
+        <h2>Turmas Cadastradas</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Turma</th>
+                    <th>Código</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>3º Ano A</td>
+                    <td>TURMA3A</td>
+                    <td>
+                        <a href="/Sistema/EditarTurma/1" class="btn btn-pequeno">Editar</a>
+                        <a href="/Sistema/ExcluirTurma/1" class="btn btn-pequeno btn-excluir">Excluir</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Alunos Cadastrados</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>E-mail</th>
+                    <th>Turma</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>João Silva</td>
+                    <td>joao@email.com</td>
+                    <td>3º Ano A</td>
+                    <td>
+                        <a href="/Sistema/EditarAluno/1" class="btn btn-pequeno">Editar</a>
+                        <a href="/Sistema/ExcluirAluno/1" class="btn btn-pequeno btn-excluir">Excluir</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Postagens</h2>
+        <div class="grade">
+            <div class="card">
+                <h3>Entrega do Projeto</h3>
+                <p>Lembramos a todos que o link do projeto deve ser enviado até sexta-feira.</p>
+                <a href="/Sistema/EditarPostagem/1" class="btn btn-pequeno">Editar</a>
+                <a href="/Sistema/ExcluirPostagem/1" class="btn btn-pequeno btn-excluir">Excluir</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <h3>Contato</h3>
+        <p>E-mail: contato@seuportfolio.com.br | WhatsApp: (11) 99999-9999</p>
+        <a href="mailto:contato@seuportfolio.com.br">Enviar E-mail</a>
+    </footer>
+
+</body>
+</html>

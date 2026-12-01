@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="listagens.html">Portfólio</a>
+        <ul>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="cadastros.html">Cadastros</a></li>
+            <li><a href="listagens.html">Listagens</a></li>
+        </ul>
+    </nav>
+
+    <section class="secao">
+        <div class="card card-login">
+            <h2>Acesso ao Sistema</h2>
+            
+            <form action="/Sistema/Login" method="POST">
+                <label>Entrar como:</label>
+                <select name="tipoLogin">
+                    <option value="Aluno">Aluno</option>
+                    <option value="Turma">Turma</option>
+                </select>
+
+                <label>E-mail (Aluno) ou Nome (Turma):</label>
+                <input type="text" name="identificador" required>
+
+                <label>Senha ou Código:</label>
+                <input type="password" name="senha" required>
+
+                <button type="submit" class="btn btn-full">Entrar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <h3>Contato</h3>
+        <p>E-mail: contato@seuportfolio.com.br | WhatsApp: (11) 99999-9999</p>
+        <a href="mailto:contato@seuportfolio.com.br">Enviar E-mail</a>
+    </footer>
+
+</body>
+</html>

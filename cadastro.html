@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="listagens.html">Portfólio</a>
+        <ul>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="cadastros.html">Cadastros</a></li>
+            <li><a href="listagens.html">Listagens</a></li>
+        </ul>
+    </nav>
+
+    <section class="secao">
+        <h2>Cadastros</h2>
+
+        <div class="grade">
+            <div class="card">
+                <h3>Nova Turma</h3>
+                <form action="/Sistema/CadastrarTurma" method="POST">
+                    <label>Nome da Turma</label>
+                    <input type="text" name="Nome" placeholder="Ex: 3º Ano A" required>
+
+                    <label>Código de Login</label>
+                    <input type="text" name="CodigoAcesso" placeholder="Ex: TURMA3A" required>
+
+                    <button type="submit" class="btn btn-full">Salvar Turma</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h3>Novo Aluno</h3>
+                <form action="/Sistema/CadastrarAluno" method="POST">
+                    <label>Nome</label>
+                    <input type="text" name="Nome" placeholder="Nome completo" required>
+
+                    <label>E-mail</label>
+                    <input type="email" name="Email" placeholder="aluno@email.com" required>
+
+                    <label>Senha</label>
+                    <input type="password" name="Senha" placeholder="••••••••" required>
+
+                    <label>Turma</label>
+                    <select name="TurmaId" required>
+                        <option value="">Selecione...</option>
+                        <option value="1">3º Ano A</option>
+                        <option value="2">3º Ano B</option>
+                    </select>
+
+                    <button type="submit" class="btn btn-full">Salvar Aluno</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h3>Nova Postagem</h3>
+                <form action="/Sistema/CadastrarPostagem" method="POST">
+                    <label>Título</label>
+                    <input type="text" name="Titulo" placeholder="Título da postagem" required>
+
+                    <label>Conteúdo</label>
+                    <textarea name="Conteudo" rows="5" placeholder="Escreva aqui..." required></textarea>
+
+                    <button type="submit" class="btn btn-full">Publicar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <h3>Contato</h3>
+        <p>E-mail: </p>
+        <a href="mailto:contato@seuportfolio.com.br">Enviar E-mail</a>
+    </footer>
+
+</body>
+</html>
