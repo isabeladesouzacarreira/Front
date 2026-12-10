@@ -1,47 +1,53 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Login</title>
-    <link rel="stylesheet" href="style.css"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Escolar - Login</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <nav>
-        <a href="index.html">Portfólio</a>
+        <div>
+            <a href="index.html">Portfólio Escolar</a>
+        </div>
         <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="aluno.html">Alunos</a></li>
+            <li><a href="#">Turmas</a></li>
+            <li><a href="cadastro.html">Cadastrar</a></li>
             <li><a href="login.html">Login</a></li>
-            <li><a href="cadastro.html">Cadastros</a></li>
-            <li><a href="listagens.html">Listagens</a></li>
         </ul>
     </nav>
 
     <section class="secao">
-        <div class="card card-login">
-            <h2>Acesso ao Sistema</h2>
-            
-            <form action="/Sistema/Login" method="POST">
-                <label>Entrar como:</label>
-                <select name="tipoLogin">
-                    <option value="Aluno">Aluno</option>
-                    <option value="Turma">Turma</option>
-                </select>
+        <div class="card">
+            <h2>Bem-vindo de volta!</h2>
+            <p>Entre com seus dados para continuar.</p>
 
-                <label>E-mail (Aluno) ou Nome (Turma):</label>
-                <input type="text" name="identificador" required>
+            <form action="index.html" method="post">
+                <div>
+                    <label for="login-email"><strong>E-mail</strong></label><br>
+                    <input type="email" id="login-email" name="email" placeholder="Digite seu e-mail" required>
+                </div>
 
-                <label>Senha ou Código:</label>
-                <input type="password" name="senha" required>
+                <div>
+                    <label for="senha"><strong>Senha</strong></label><br>
+                    <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+                </div>
 
-                <button type="submit" class="btn btn-full">Entrar</button>
+                <div id="contato">
+                    <button type="submit">Entrar</button>
+                </div>
             </form>
+
+            <a href="index.html">Voltar para o início</a>
         </div>
     </section>
 
-    <footer id="contato">
-        <h3>Contato</h3>
-        <p>E-mail: </p>
-        <a href="mailto:contato@seuportfolio.com.br">Enviar E-mail</a>
+    <footer id="contato" class="secao">
+        <p>Portfólio Escolar &copy; 2026</p>
     </footer>
 
 </body>
